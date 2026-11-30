@@ -1,6 +1,22 @@
 {
   "history": [
     {
+      "date": "2026-11-30 13:01:04",
+      "total_value": 84209.1842517337,
+      "exchange_rate": 1341.1,
+      "stock_value": 70678.9425,
+      "accounts": {
+        "turtle": {
+          "stock_value": 23064.556,
+          "total_value": 24329.6942808143
+        },
+        "unlimited": {
+          "stock_value": 47614.3865,
+          "total_value": 59879.4899709194
+        }
+      }
+    },
+    {
       "date": "2026-11-30 12:01:17",
       "total_value": 83788.8703303259,
       "exchange_rate": 1341.1,
@@ -11479,22 +11495,6 @@
           "total_value": 50293.403493386
         }
       }
-    },
-    {
-      "date": "2026-09-16 20:05:25",
-      "total_value": 72751.605704574,
-      "exchange_rate": 1353.3,
-      "stock_value": 59990.53999999999,
-      "accounts": {
-        "turtle": {
-          "stock_value": 18196.56,
-          "total_value": 23687.4624990763
-        },
-        "unlimited": {
-          "stock_value": 41793.98,
-          "total_value": 49064.1432054977
-        }
-      }
     }
   ],
   "max_length": 720,
@@ -11503,7 +11503,7 @@
       "account": "turtle",
       "avg_price": 30.3369,
       "excg": "AMEX",
-      "now_price": 31.7719,
+      "now_price": 31.83,
       "qty": 252,
       "symbol": "GLL"
     },
@@ -11511,7 +11511,7 @@
       "account": "turtle",
       "avg_price": 67.8609,
       "excg": "AMEX",
-      "now_price": 64.35,
+      "now_price": 63.9809,
       "qty": 24,
       "symbol": "QID"
     },
@@ -11519,7 +11519,7 @@
       "account": "turtle",
       "avg_price": 19.8218,
       "excg": "AMEX",
-      "now_price": 20.6158,
+      "now_price": 20.42,
       "qty": 79,
       "symbol": "SCO"
     },
@@ -11527,7 +11527,7 @@
       "account": "unlimited",
       "avg_price": 68.6213,
       "excg": "AMEX",
-      "now_price": 39.0301,
+      "now_price": 39.63,
       "qty": 509,
       "symbol": "SOXL"
     },
@@ -11535,7 +11535,7 @@
       "account": "turtle",
       "avg_price": 29.5546,
       "excg": "AMEX",
-      "now_price": 32.28,
+      "now_price": 32.025,
       "qty": 334,
       "symbol": "SSG"
     },
@@ -11543,7 +11543,7 @@
       "account": "unlimited",
       "avg_price": 60.4367,
       "excg": "NASD",
-      "now_price": 49.79,
+      "now_price": 50.1695,
       "qty": 547,
       "symbol": "TQQQ"
     },
@@ -11551,21 +11551,21 @@
       "account": "turtle",
       "avg_price": 25.6187,
       "excg": "AMEX",
-      "now_price": 24.41,
+      "now_price": 24.4556,
       "qty": 49,
       "symbol": "TWM"
     }
   },
   "exchange_rate": 1341.1,
-  "total_value": 83788.8703303259,
+  "total_value": 84209.1842517337,
   "accounts": {
     "turtle": {
-      "stock_value": 23157.177,
-      "total_value": 24422.3167549027
+      "stock_value": 23064.556,
+      "total_value": 24329.6942808143
     },
     "unlimited": {
-      "stock_value": 47101.4509,
-      "total_value": 59366.5535754232
+      "stock_value": 47614.3865,
+      "total_value": 59879.4899709194
     }
   }
 }
