@@ -1,6 +1,22 @@
 {
   "history": [
     {
+      "date": "2026-12-10 13:01:10",
+      "total_value": 79557.3106060606,
+      "exchange_rate": 1320,
+      "stock_value": 56028.286,
+      "accounts": {
+        "turtle": {
+          "stock_value": 11409.44,
+          "total_value": 24285.8507575758
+        },
+        "unlimited": {
+          "stock_value": 44618.846,
+          "total_value": 55271.4598484848
+        }
+      }
+    },
+    {
       "date": "2026-12-10 12:01:20",
       "total_value": 79902.9166666667,
       "exchange_rate": 1320,
@@ -11479,22 +11495,6 @@
           "total_value": 58387.5229289941
         }
       }
-    },
-    {
-      "date": "2026-09-28 19:46:20",
-      "total_value": 82219.7337278106,
-      "exchange_rate": 1352,
-      "stock_value": 31462.257200000004,
-      "accounts": {
-        "turtle": {
-          "stock_value": 21867.0104,
-          "total_value": 23860.3439349112
-        },
-        "unlimited": {
-          "stock_value": 9595.2468,
-          "total_value": 58359.3897928994
-        }
-      }
     }
   ],
   "max_length": 720,
@@ -11503,7 +11503,7 @@
       "account": "unlimited",
       "avg_price": 60.5473,
       "excg": "AMEX",
-      "now_price": 34.9974,
+      "now_price": 34.601,
       "qty": 526,
       "symbol": "SOXL"
     },
@@ -11511,7 +11511,7 @@
       "account": "turtle",
       "avg_price": 29.5546,
       "excg": "AMEX",
-      "now_price": 34.43,
+      "now_price": 34.16,
       "qty": 334,
       "symbol": "SSG"
     },
@@ -11519,21 +11519,21 @@
       "account": "unlimited",
       "avg_price": 57.8012,
       "excg": "NASD",
-      "now_price": 47.945,
+      "now_price": 47.86,
       "qty": 552,
       "symbol": "TQQQ"
     }
   },
   "exchange_rate": 1320,
-  "total_value": 79902.9166666667,
+  "total_value": 79557.3106060606,
   "accounts": {
     "turtle": {
-      "stock_value": 11499.62,
-      "total_value": 24376.0310606061
+      "stock_value": 11409.44,
+      "total_value": 24285.8507575758
     },
     "unlimited": {
-      "stock_value": 44874.2724,
-      "total_value": 55526.8856060606
+      "stock_value": 44618.846,
+      "total_value": 55271.4598484848
     }
   }
 }
