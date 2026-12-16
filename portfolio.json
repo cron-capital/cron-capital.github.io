@@ -1,6 +1,22 @@
 {
   "history": [
     {
+      "date": "2026-12-16 11:01:10",
+      "total_value": 76440.9051433705,
+      "exchange_rate": 1335.7,
+      "stock_value": 63129.70999999999,
+      "accounts": {
+        "turtle": {
+          "stock_value": 14124.36,
+          "total_value": 24603.3211050386
+        },
+        "unlimited": {
+          "stock_value": 49005.35,
+          "total_value": 51837.584038332
+        }
+      }
+    },
+    {
       "date": "2026-12-16 10:01:12",
       "total_value": 76929.7207456764,
       "exchange_rate": 1335.7,
@@ -11479,22 +11495,6 @@
           "total_value": 59327.4639599882
         }
       }
-    },
-    {
-      "date": "2026-10-02 18:01:25",
-      "total_value": 83621.4062959694,
-      "exchange_rate": 1359.6,
-      "stock_value": 29625.050000000003,
-      "accounts": {
-        "turtle": {
-          "stock_value": 24290.27,
-          "total_value": 24293.2825831127
-        },
-        "unlimited": {
-          "stock_value": 5334.78,
-          "total_value": 59328.1237128567
-        }
-      }
     }
   ],
   "max_length": 720,
@@ -11503,7 +11503,7 @@
       "account": "turtle",
       "avg_price": 22.579,
       "excg": "AMEX",
-      "now_price": 22.69,
+      "now_price": 22.43,
       "qty": 106,
       "symbol": "SCO"
     },
@@ -11511,7 +11511,7 @@
       "account": "unlimited",
       "avg_price": 54.9173,
       "excg": "AMEX",
-      "now_price": 32.4205,
+      "now_price": 32.05,
       "qty": 651,
       "symbol": "SOXL"
     },
@@ -11519,7 +11519,7 @@
       "account": "turtle",
       "avg_price": 29.5546,
       "excg": "AMEX",
-      "now_price": 35.14,
+      "now_price": 35.17,
       "qty": 334,
       "symbol": "SSG"
     },
@@ -11527,21 +11527,21 @@
       "account": "unlimited",
       "avg_price": 55.9435,
       "excg": "NASD",
-      "now_price": 44.3295,
+      "now_price": 43.97,
       "qty": 640,
       "symbol": "TQQQ"
     }
   },
   "exchange_rate": 1335.7,
-  "total_value": 76929.7207456764,
+  "total_value": 76440.9051433705,
   "accounts": {
     "turtle": {
-      "stock_value": 14141.9,
-      "total_value": 24620.8609717751
+      "stock_value": 14124.36,
+      "total_value": 24603.3211050386
     },
     "unlimited": {
-      "stock_value": 49476.6255,
-      "total_value": 52308.8597739013
+      "stock_value": 49005.35,
+      "total_value": 51837.584038332
     }
   }
 }
