@@ -1,6 +1,22 @@
 {
   "history": [
     {
+      "date": "2026-12-18 09:01:32",
+      "total_value": 84871.2245351507,
+      "exchange_rate": 1349.9,
+      "stock_value": 47588.350000000006,
+      "accounts": {
+        "turtle": {
+          "stock_value": 0,
+          "total_value": 21820.9919253278
+        },
+        "unlimited": {
+          "stock_value": 47588.35,
+          "total_value": 63050.2326098229
+        }
+      }
+    },
+    {
       "date": "2026-12-17 21:05:33",
       "total_value": 86730.6448030797,
       "exchange_rate": 1350.8,
@@ -11479,22 +11495,6 @@
           "total_value": 59566.6293706294
         }
       }
-    },
-    {
-      "date": "2026-10-06 17:01:16",
-      "total_value": 83968.6669120353,
-      "exchange_rate": 1358.5,
-      "stock_value": 28707.45,
-      "accounts": {
-        "turtle": {
-          "stock_value": 24401.22,
-          "total_value": 24404.2333456018
-        },
-        "unlimited": {
-          "stock_value": 4306.23,
-          "total_value": 59564.4335664336
-        }
-      }
     }
   ],
   "max_length": 720,
@@ -11503,7 +11503,7 @@
       "account": "unlimited",
       "avg_price": 54.1624,
       "excg": "AMEX",
-      "now_price": 45.1,
+      "now_price": 42.35,
       "qty": 509,
       "symbol": "SOXL"
     },
@@ -11511,21 +11511,21 @@
       "account": "unlimited",
       "avg_price": 55.4444,
       "excg": "NASD",
-      "now_price": 51.52,
+      "now_price": 50.45,
       "qty": 516,
       "symbol": "TQQQ"
     }
   },
-  "exchange_rate": 1350.8,
-  "total_value": 86730.6448030797,
+  "exchange_rate": 1349.9,
+  "total_value": 84871.2245351507,
   "accounts": {
     "turtle": {
       "stock_value": 0,
-      "total_value": 21778.0515250222
+      "total_value": 21820.9919253278
     },
     "unlimited": {
-      "stock_value": 49540.22,
-      "total_value": 64952.5932780575
+      "stock_value": 47588.35,
+      "total_value": 63050.2326098229
     }
   }
 }
