@@ -1,6 +1,22 @@
 {
   "history": [
     {
+      "date": "2026-12-23 17:01:35",
+      "total_value": 83171.7291449702,
+      "exchange_rate": 1339.25,
+      "stock_value": 40548.58840000001,
+      "accounts": {
+        "turtle": {
+          "stock_value": 835.23,
+          "total_value": 21713.997386597
+        },
+        "unlimited": {
+          "stock_value": 39713.3584,
+          "total_value": 61457.7317583732
+        }
+      }
+    },
+    {
       "date": "2026-12-23 16:01:42",
       "total_value": 82882.1422450305,
       "exchange_rate": 1339.75,
@@ -11479,22 +11495,6 @@
           "total_value": 58853.8400597907
         }
       }
-    },
-    {
-      "date": "2026-10-12 12:01:17",
-      "total_value": 83746.9297458894,
-      "exchange_rate": 1338,
-      "stock_value": 32799.8332,
-      "accounts": {
-        "turtle": {
-          "stock_value": 24897.4205,
-          "total_value": 24900.432735426
-        },
-        "unlimited": {
-          "stock_value": 7902.4127,
-          "total_value": 58846.4970104634
-        }
-      }
     }
   ],
   "max_length": 720,
@@ -11503,7 +11503,7 @@
       "account": "turtle",
       "avg_price": 78.1945,
       "excg": "AMEX",
-      "now_price": 75.67,
+      "now_price": 75.93,
       "qty": 11,
       "symbol": "QLD"
     },
@@ -11511,7 +11511,7 @@
       "account": "unlimited",
       "avg_price": 52.7285,
       "excg": "AMEX",
-      "now_price": 37.33,
+      "now_price": 37.6846,
       "qty": 579,
       "symbol": "SOXL"
     },
@@ -11519,21 +11519,21 @@
       "account": "unlimited",
       "avg_price": 55.1287,
       "excg": "NASD",
-      "now_price": 52.26,
+      "now_price": 52.475,
       "qty": 341,
       "symbol": "TQQQ"
     }
   },
-  "exchange_rate": 1339.75,
-  "total_value": 82882.1422450305,
+  "exchange_rate": 1339.25,
+  "total_value": 83171.7291449702,
   "accounts": {
     "turtle": {
-      "stock_value": 832.37,
-      "total_value": 21703.0386266094
+      "stock_value": 835.23,
+      "total_value": 21713.997386597
     },
     "unlimited": {
-      "stock_value": 39434.73,
-      "total_value": 61179.1036184211
+      "stock_value": 39713.3584,
+      "total_value": 61457.7317583732
     }
   }
 }
