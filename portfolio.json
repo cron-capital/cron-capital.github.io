@@ -1,6 +1,22 @@
 {
   "history": [
     {
+      "date": "2026-12-28 20:01:42",
+      "total_value": 84179.3815418762,
+      "exchange_rate": 1339.56,
+      "stock_value": 38627.265,
+      "accounts": {
+        "turtle": {
+          "stock_value": 848.1,
+          "total_value": 21693.7233121323
+        },
+        "unlimited": {
+          "stock_value": 37779.165,
+          "total_value": 62485.6582297439
+        }
+      }
+    },
+    {
       "date": "2026-12-28 19:01:33",
       "total_value": 83903.2147314903,
       "exchange_rate": 1339.56,
@@ -11479,22 +11495,6 @@
           "total_value": 58035.9231629989
         }
       }
-    },
-    {
-      "date": "2026-10-14 12:01:02",
-      "total_value": 83838.8847444983,
-      "exchange_rate": 1340.5,
-      "stock_value": 35463.757000000005,
-      "accounts": {
-        "turtle": {
-          "stock_value": 25462.86,
-          "total_value": 25484.2334949646
-        },
-        "unlimited": {
-          "stock_value": 10000.897,
-          "total_value": 58354.6512495338
-        }
-      }
     }
   ],
   "max_length": 720,
@@ -11503,7 +11503,7 @@
       "account": "turtle",
       "avg_price": 78.1945,
       "excg": "AMEX",
-      "now_price": 76.95,
+      "now_price": 77.1,
       "qty": 11,
       "symbol": "QLD"
     },
@@ -11511,7 +11511,7 @@
       "account": "unlimited",
       "avg_price": 52.2238,
       "excg": "AMEX",
-      "now_price": 38.1715,
+      "now_price": 38.605,
       "qty": 603,
       "symbol": "SOXL"
     },
@@ -11519,21 +11519,21 @@
       "account": "unlimited",
       "avg_price": 55.0581,
       "excg": "NASD",
-      "now_price": 53.6564,
+      "now_price": 53.705,
       "qty": 270,
       "symbol": "TQQQ"
     }
   },
   "exchange_rate": 1339.56,
-  "total_value": 83903.2147314903,
+  "total_value": 84179.3815418762,
   "accounts": {
     "turtle": {
-      "stock_value": 846.45,
-      "total_value": 21692.0787422736
+      "stock_value": 848.1,
+      "total_value": 21693.7233121323
     },
     "unlimited": {
-      "stock_value": 37504.6425,
-      "total_value": 62211.1359892167
+      "stock_value": 37779.165,
+      "total_value": 62485.6582297439
     }
   }
 }
